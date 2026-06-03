@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Сумма счета -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="30dp"
+        android:text="Калькулятор чаевых"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Сумма счета:"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etBill"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+        android:hint="Например: 1000.50"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Процент чаевых -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Процент чаевых (5-30%):"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etTipPercent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="15"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Количество человек -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Количество человек (1-20):"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etPeople"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:text="1"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Округление -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Округление чаевых:"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgRounding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp">
+
+        <RadioButton
+            android:id="@+id/rbDown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="В меньшую сторону"
+            android:buttonTint="#2196F3"/>
+
+        <RadioButton
+            android:id="@+id/rbUp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="В большую сторону"
+            android:buttonTint="#2196F3"/>
+
+        <RadioButton
+            android:id="@+id/rbNearest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="До ближайшего целого"
+            android:checked="true"
+            android:buttonTint="#2196F3"/>
+
+    </RadioGroup>
+
+    <!-- Кнопка -->
+    <Button
+        android:id="@+id/btnCalc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#2196F3"
+        android:text="Рассчитать"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Результаты -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Результат появится здесь"
+        android:textSize="16sp"
+        android:background="#E0E0E0"
+        android:padding="15dp"
+        android:lineSpacingExtra="5dp"/>
+
+</LinearLayout>
